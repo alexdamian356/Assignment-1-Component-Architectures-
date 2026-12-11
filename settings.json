@@ -1,0 +1,9 @@
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Users\\music\\AppData\\Local\\Programs\\LibericaJDK-21",
+            "default": true
+        }
+    ]
+}
